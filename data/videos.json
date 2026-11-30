@@ -26,6 +26,21 @@
   },
   "videos": [
     {
+      "id": "kids-crafts-01-s02",
+      "youtube_id": "y7WSqI3fzPg",
+      "url": "https://www.youtube.com/watch?v=y7WSqI3fzPg",
+      "title": "Snip, Cut, Open: Paper Snowflake for Kids #Shorts",
+      "series": "kids-crafts",
+      "series_name": "Kids Crafts & Activities",
+      "audience": "kids",
+      "type": "short",
+      "duration_s": 20,
+      "duration": "0:20",
+      "published": "2026-11-30",
+      "thumbnail": null,
+      "channel": "kids"
+    },
+    {
       "id": "drawing-tips-20-s01",
       "youtube_id": "K6FWrJapHqk",
       "url": "https://www.youtube.com/watch?v=K6FWrJapHqk",
@@ -128,21 +143,6 @@
       "duration": "1:25",
       "published": "2026-11-28",
       "thumbnail": "assets/videos/kids-crafts-03.jpg",
-      "channel": "kids"
-    },
-    {
-      "id": "kids-crafts-02-s02",
-      "youtube_id": "9usta1iwIF4",
-      "url": "https://www.youtube.com/watch?v=9usta1iwIF4",
-      "title": "Pop-Up Card Quiz for Kids! Can You Get 3 Stars? #Shorts",
-      "series": "kids-crafts",
-      "series_name": "Kids Crafts & Activities",
-      "audience": "kids",
-      "type": "short",
-      "duration_s": 22.6,
-      "duration": "0:23",
-      "published": "2026-11-28",
-      "thumbnail": null,
       "channel": "kids"
     }
   ]
