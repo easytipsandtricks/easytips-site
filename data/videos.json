@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "channel": "https://www.youtube.com/channel/UCg96a4lQa2eGcjYYQa8_wFQ",
   "channels": {
     "main": {
@@ -25,6 +25,21 @@
     }
   },
   "videos": [
+    {
+      "id": "okkate-04",
+      "youtube_id": "sqwR4trzyBg",
+      "url": "https://www.youtube.com/watch?v=sqwR4trzyBg",
+      "title": "Where are you right now? #Shorts",
+      "series": "okkate",
+      "series_name": "Okkate",
+      "audience": "grown-ups",
+      "type": "short",
+      "duration_s": 59.1,
+      "duration": "0:59",
+      "published": "2026-12-01",
+      "thumbnail": "assets/videos/okkate-04.jpg",
+      "channel": "okkate"
+    },
     {
       "id": "kids-crafts-16",
       "youtube_id": "2ym9vxoA8vo",
@@ -129,21 +144,6 @@
       "published": "2026-11-30",
       "thumbnail": null,
       "channel": "main"
-    },
-    {
-      "id": "kids-crafts-06",
-      "youtube_id": "D3Vl6DOYfSI",
-      "url": "https://www.youtube.com/watch?v=D3Vl6DOYfSI",
-      "title": "Fold a Paper Star That Pops Up! Easy Tree Ornament",
-      "series": "kids-crafts",
-      "series_name": "Kids Crafts & Activities",
-      "audience": "kids",
-      "type": "full",
-      "duration_s": 74.7,
-      "duration": "1:15",
-      "published": "2026-11-30",
-      "thumbnail": "assets/videos/kids-crafts-06.jpg",
-      "channel": "kids"
     }
   ]
 }
