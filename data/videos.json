@@ -26,6 +26,21 @@
   },
   "videos": [
     {
+      "id": "drawing-tips-25",
+      "youtube_id": "Y7_E1-klDAA",
+      "url": "https://www.youtube.com/watch?v=Y7_E1-klDAA",
+      "title": "Draw a Candy Cane in 3 Easy Steps! #Shorts",
+      "series": "drawing-tips",
+      "series_name": "Drawing Tips",
+      "audience": "kids",
+      "type": "short",
+      "duration_s": 39.5,
+      "duration": "0:40",
+      "published": "2026-12-08",
+      "thumbnail": "assets/videos/drawing-tips-25.jpg",
+      "channel": "kids"
+    },
+    {
       "id": "creaky-door-13",
       "youtube_id": "wtTRBWteLbo",
       "url": "https://www.youtube.com/watch?v=wtTRBWteLbo",
@@ -129,21 +144,6 @@
       "published": "2026-12-06",
       "thumbnail": "assets/videos/creaky-door-12.jpg",
       "channel": "creaky"
-    },
-    {
-      "id": "driving-tips-15-s02",
-      "youtube_id": "vNMk9wR0L1Q",
-      "url": "https://www.youtube.com/watch?v=vNMk9wR0L1Q",
-      "title": "Stuck in Snow in Your Car? Do This #Shorts",
-      "series": "driving-tips",
-      "series_name": "Driving Tips",
-      "audience": "grown-ups",
-      "type": "short",
-      "duration_s": 21.5,
-      "duration": "0:22",
-      "published": "2026-12-06",
-      "thumbnail": null,
-      "channel": "main"
     }
   ]
 }
