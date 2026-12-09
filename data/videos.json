@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "channel": "https://www.youtube.com/channel/UCg96a4lQa2eGcjYYQa8_wFQ",
   "channels": {
     "main": {
@@ -25,6 +25,66 @@
     }
   },
   "videos": [
+    {
+      "id": "creaky-door-14",
+      "youtube_id": "R1bgLky-Jj4",
+      "url": "https://www.youtube.com/watch?v=R1bgLky-Jj4",
+      "title": "She Was Always There First | The Lift Part 3/3",
+      "series": "creaky-door",
+      "series_name": "Creaky Door Stories",
+      "audience": "grown-ups",
+      "type": "short",
+      "duration_s": 74.5,
+      "duration": "1:15",
+      "published": "2026-12-08",
+      "thumbnail": "assets/videos/creaky-door-14.jpg",
+      "channel": "creaky"
+    },
+    {
+      "id": "drawing-tips-21",
+      "youtube_id": "7azPKA58lK4",
+      "url": "https://www.youtube.com/watch?v=7azPKA58lK4",
+      "title": "Gingerbread Man Drawing for Kids: Our Hero Becomes a Cookie!",
+      "series": "drawing-tips",
+      "series_name": "Drawing Tips",
+      "audience": "kids",
+      "type": "full",
+      "duration_s": 209.5,
+      "duration": "3:30",
+      "published": "2026-12-08",
+      "thumbnail": "assets/videos/drawing-tips-21.jpg",
+      "channel": "kids"
+    },
+    {
+      "id": "how-cars-work-01-s03",
+      "youtube_id": "yhYcyqZIfb4",
+      "url": "https://www.youtube.com/watch?v=yhYcyqZIfb4",
+      "title": "What Happens Inside a Car Engine? #Shorts",
+      "series": "how-cars-work",
+      "series_name": "How Cars Work",
+      "audience": "grown-ups",
+      "type": "short",
+      "duration_s": 26.7,
+      "duration": "0:27",
+      "published": "2026-12-08",
+      "thumbnail": null,
+      "channel": "main"
+    },
+    {
+      "id": "home-life-tips-10-s01",
+      "youtube_id": "6IesCNUBXRE",
+      "url": "https://www.youtube.com/watch?v=6IesCNUBXRE",
+      "title": "Measure Wrapping Paper With the Box #Shorts",
+      "series": "home-life-tips",
+      "series_name": "Home & Life Tips",
+      "audience": "grown-ups",
+      "type": "short",
+      "duration_s": 22,
+      "duration": "0:22",
+      "published": "2026-12-08",
+      "thumbnail": null,
+      "channel": "main"
+    },
     {
       "id": "drawing-tips-25",
       "youtube_id": "Y7_E1-klDAA",
@@ -84,66 +144,6 @@
       "published": "2026-12-07",
       "thumbnail": null,
       "channel": "kids"
-    },
-    {
-      "id": "driving-tips-19",
-      "youtube_id": "nqi2jLQ4Wyo",
-      "url": "https://www.youtube.com/watch?v=nqi2jLQ4Wyo",
-      "title": "How Can a Dead Key Fob Still Start Your Car? #Shorts",
-      "series": "driving-tips",
-      "series_name": "Driving Tips",
-      "audience": "grown-ups",
-      "type": "short",
-      "duration_s": 50.3,
-      "duration": "0:50",
-      "published": "2026-12-07",
-      "thumbnail": null,
-      "channel": "main"
-    },
-    {
-      "id": "kids-crafts-21",
-      "youtube_id": "OyfUJdSJAcM",
-      "url": "https://www.youtube.com/watch?v=OyfUJdSJAcM",
-      "title": "Why Is December 21 the Shortest Day? (Quiz) #Shorts",
-      "series": "kids-crafts",
-      "series_name": "Kids Crafts & Activities",
-      "audience": "kids",
-      "type": "short",
-      "duration_s": 43.8,
-      "duration": "0:44",
-      "published": "2026-12-07",
-      "thumbnail": "assets/videos/kids-crafts-21.jpg",
-      "channel": "kids"
-    },
-    {
-      "id": "how-cars-work-09",
-      "youtube_id": "EFHuoH__RdQ",
-      "url": "https://www.youtube.com/watch?v=EFHuoH__RdQ",
-      "title": "AWD vs 4WD in Snow: What They Do (and Can't Do)",
-      "series": "how-cars-work",
-      "series_name": "How Cars Work",
-      "audience": "grown-ups",
-      "type": "full",
-      "duration_s": 244.6,
-      "duration": "4:05",
-      "published": "2026-12-07",
-      "thumbnail": "assets/videos/how-cars-work-09.jpg",
-      "channel": "main"
-    },
-    {
-      "id": "creaky-door-12",
-      "youtube_id": "mCpLKn-Kv70",
-      "url": "https://www.youtube.com/watch?v=mCpLKn-Kv70",
-      "title": "Never Give Her a Lift | The Lift Part 1/3",
-      "series": "creaky-door",
-      "series_name": "Creaky Door Stories",
-      "audience": "grown-ups",
-      "type": "short",
-      "duration_s": 74,
-      "duration": "1:14",
-      "published": "2026-12-06",
-      "thumbnail": "assets/videos/creaky-door-12.jpg",
-      "channel": "creaky"
     }
   ]
 }
