@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "channel": "https://www.youtube.com/channel/UCg96a4lQa2eGcjYYQa8_wFQ",
   "channels": {
     "main": {
@@ -25,6 +25,51 @@
     }
   },
   "videos": [
+    {
+      "id": "drawing-tips-27",
+      "youtube_id": "kYfyn0bJM7M",
+      "url": "https://www.youtube.com/watch?v=kYfyn0bJM7M",
+      "title": "How to Draw a Mug of Hot Cocoa Step by Step #Shorts",
+      "series": "drawing-tips",
+      "series_name": "Drawing Tips",
+      "audience": "kids",
+      "type": "short",
+      "duration_s": 44.5,
+      "duration": "0:45",
+      "published": "2026-12-11",
+      "thumbnail": "assets/videos/drawing-tips-27.jpg",
+      "channel": "kids"
+    },
+    {
+      "id": "driving-tips-14-s01",
+      "youtube_id": "CxFudYip9GQ",
+      "url": "https://www.youtube.com/watch?v=CxFudYip9GQ",
+      "title": "Stopping on Ice Takes Far Longer #Shorts",
+      "series": "driving-tips",
+      "series_name": "Driving Tips",
+      "audience": "grown-ups",
+      "type": "short",
+      "duration_s": 32.2,
+      "duration": "0:32",
+      "published": "2026-12-10",
+      "thumbnail": null,
+      "channel": "main"
+    },
+    {
+      "id": "okkate-11",
+      "youtube_id": "zn5SVdnU3pw",
+      "url": "https://www.youtube.com/watch?v=zn5SVdnU3pw",
+      "title": "Why Won't the Mind Stop Spinning? #Shorts",
+      "series": "okkate",
+      "series_name": "Okkate",
+      "audience": "grown-ups",
+      "type": "short",
+      "duration_s": 71.4,
+      "duration": "1:11",
+      "published": "2026-12-10",
+      "thumbnail": null,
+      "channel": "okkate"
+    },
     {
       "id": "creaky-door-17-s01",
       "youtube_id": "j08XhyEZA_4",
@@ -99,51 +144,6 @@
       "published": "2026-12-09",
       "thumbnail": null,
       "channel": "main"
-    },
-    {
-      "id": "drawing-tips-26",
-      "youtube_id": "RJoGFvy41TI",
-      "url": "https://www.youtube.com/watch?v=RJoGFvy41TI",
-      "title": "Pom-Pom on Top! Draw a Cozy Winter Hat #Shorts",
-      "series": "drawing-tips",
-      "series_name": "Drawing Tips",
-      "audience": "kids",
-      "type": "short",
-      "duration_s": 42.9,
-      "duration": "0:43",
-      "published": "2026-12-09",
-      "thumbnail": "assets/videos/drawing-tips-26.jpg",
-      "channel": "kids"
-    },
-    {
-      "id": "home-life-tips-45",
-      "youtube_id": "yE-FO8Dfhqs",
-      "url": "https://www.youtube.com/watch?v=yE-FO8Dfhqs",
-      "title": "Holiday Ham: Already Cooked? Reheat It to 140 °F",
-      "series": "home-life-tips",
-      "series_name": "Home & Life Tips",
-      "audience": "grown-ups",
-      "type": "full",
-      "duration_s": 216.5,
-      "duration": "3:37",
-      "published": "2026-12-09",
-      "thumbnail": "assets/videos/home-life-tips-45.jpg",
-      "channel": "main"
-    },
-    {
-      "id": "creaky-door-14",
-      "youtube_id": "R1bgLky-Jj4",
-      "url": "https://www.youtube.com/watch?v=R1bgLky-Jj4",
-      "title": "She Was Always There First | The Lift Part 3/3",
-      "series": "creaky-door",
-      "series_name": "Creaky Door Stories",
-      "audience": "grown-ups",
-      "type": "short",
-      "duration_s": 74.5,
-      "duration": "1:15",
-      "published": "2026-12-08",
-      "thumbnail": "assets/videos/creaky-door-14.jpg",
-      "channel": "creaky"
     }
   ]
 }
