@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "channel": "https://www.youtube.com/channel/UCg96a4lQa2eGcjYYQa8_wFQ",
   "channels": {
     "main": {
@@ -25,6 +25,51 @@
     }
   },
   "videos": [
+    {
+      "id": "home-life-tips-61",
+      "youtube_id": "VGCPkrrkxSA",
+      "url": "https://www.youtube.com/watch?v=VGCPkrrkxSA",
+      "title": "Space Heater Safety: 3 Feet, Wall Outlet, Off When You Sleep",
+      "series": "home-life-tips",
+      "series_name": "Home & Life Tips",
+      "audience": "grown-ups",
+      "type": "full",
+      "duration_s": 197.2,
+      "duration": "3:17",
+      "published": "2026-12-14",
+      "thumbnail": "assets/videos/home-life-tips-61.jpg",
+      "channel": "main"
+    },
+    {
+      "id": "creaky-door-19",
+      "youtube_id": "p-xnYUfqyBY",
+      "url": "https://www.youtube.com/watch?v=p-xnYUfqyBY",
+      "title": "Keep the Baby Quiet | Don't Cry at the Wake Part 2/3",
+      "series": "creaky-door",
+      "series_name": "Creaky Door Stories",
+      "audience": "grown-ups",
+      "type": "short",
+      "duration_s": 65.5,
+      "duration": "1:06",
+      "published": "2026-12-13",
+      "thumbnail": "assets/videos/creaky-door-19.jpg",
+      "channel": "creaky"
+    },
+    {
+      "id": "kids-crafts-22",
+      "youtube_id": "q5OnNCsBW3k",
+      "url": "https://www.youtube.com/watch?v=q5OnNCsBW3k",
+      "title": "How to Make a Paper-Roll Reindeer (Easy Kids Craft) #Shorts",
+      "series": "kids-crafts",
+      "series_name": "Kids Crafts & Activities",
+      "audience": "kids",
+      "type": "short",
+      "duration_s": 42.3,
+      "duration": "0:42",
+      "published": "2026-12-13",
+      "thumbnail": "assets/videos/kids-crafts-22.jpg",
+      "channel": "kids"
+    },
     {
       "id": "creaky-door-18",
       "youtube_id": "dYE9JSfBirQ",
@@ -99,51 +144,6 @@
       "published": "2026-12-11",
       "thumbnail": null,
       "channel": "okkate"
-    },
-    {
-      "id": "how-cars-work-10",
-      "youtube_id": "ZRSewTxehAE",
-      "url": "https://www.youtube.com/watch?v=ZRSewTxehAE",
-      "title": "Why Each Cylinder Fires Only Every Other Turn #Shorts",
-      "series": "how-cars-work",
-      "series_name": "How Cars Work",
-      "audience": "grown-ups",
-      "type": "short",
-      "duration_s": 54.5,
-      "duration": "0:55",
-      "published": "2026-12-11",
-      "thumbnail": null,
-      "channel": "main"
-    },
-    {
-      "id": "drawing-tips-27",
-      "youtube_id": "kYfyn0bJM7M",
-      "url": "https://www.youtube.com/watch?v=kYfyn0bJM7M",
-      "title": "How to Draw a Mug of Hot Cocoa Step by Step #Shorts",
-      "series": "drawing-tips",
-      "series_name": "Drawing Tips",
-      "audience": "kids",
-      "type": "short",
-      "duration_s": 44.5,
-      "duration": "0:45",
-      "published": "2026-12-11",
-      "thumbnail": "assets/videos/drawing-tips-27.jpg",
-      "channel": "kids"
-    },
-    {
-      "id": "driving-tips-14-s01",
-      "youtube_id": "CxFudYip9GQ",
-      "url": "https://www.youtube.com/watch?v=CxFudYip9GQ",
-      "title": "Stopping on Ice Takes Far Longer #Shorts",
-      "series": "driving-tips",
-      "series_name": "Driving Tips",
-      "audience": "grown-ups",
-      "type": "short",
-      "duration_s": 32.2,
-      "duration": "0:32",
-      "published": "2026-12-10",
-      "thumbnail": null,
-      "channel": "main"
     }
   ]
 }
