@@ -26,6 +26,21 @@
   },
   "videos": [
     {
+      "id": "kids-crafts-25",
+      "youtube_id": "msgVaiggKwI",
+      "url": "https://www.youtube.com/watch?v=msgVaiggKwI",
+      "title": "Torn Paper Mittens: Easy Winter Craft for Kids #Shorts",
+      "series": "kids-crafts",
+      "series_name": "Kids Crafts & Activities",
+      "audience": "kids",
+      "type": "short",
+      "duration_s": 44.8,
+      "duration": "0:45",
+      "published": "2026-12-21",
+      "thumbnail": "assets/videos/kids-crafts-25.jpg",
+      "channel": "kids"
+    },
+    {
       "id": "home-life-tips-47",
       "youtube_id": "tdi8utTD4y8",
       "url": "https://www.youtube.com/watch?v=tdi8utTD4y8",
@@ -129,21 +144,6 @@
       "published": "2026-12-18",
       "thumbnail": null,
       "channel": "okkate"
-    },
-    {
-      "id": "driving-tips-24",
-      "youtube_id": "-RFcwtTYv5c",
-      "url": "https://www.youtube.com/watch?v=-RFcwtTYv5c",
-      "title": "Winter Wiper Blades and Washer Fluid: 6 Easy Steps",
-      "series": "driving-tips",
-      "series_name": "Driving Tips",
-      "audience": "grown-ups",
-      "type": "full",
-      "duration_s": 244.6,
-      "duration": "4:05",
-      "published": "2026-12-18",
-      "thumbnail": "assets/videos/driving-tips-24.jpg",
-      "channel": "main"
     }
   ]
 }
