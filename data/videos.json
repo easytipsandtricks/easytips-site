@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "channel": "https://www.youtube.com/channel/UCg96a4lQa2eGcjYYQa8_wFQ",
   "channels": {
     "main": {
@@ -25,6 +25,36 @@
     }
   },
   "videos": [
+    {
+      "id": "drawing-tips-33",
+      "youtube_id": "j8KXLYk4V10",
+      "url": "https://www.youtube.com/watch?v=j8KXLYk4V10",
+      "title": "Snowy Scene Drawing for Kids: Big Tree, Small Tree! #Shorts",
+      "series": "drawing-tips",
+      "series_name": "Drawing Tips",
+      "audience": "kids",
+      "type": "short",
+      "duration_s": 44.4,
+      "duration": "0:44",
+      "published": "2026-12-22",
+      "thumbnail": "assets/videos/drawing-tips-33.jpg",
+      "channel": "kids"
+    },
+    {
+      "id": "creaky-door-21",
+      "youtube_id": "gCXQ0tCf7Rw",
+      "url": "https://www.youtube.com/watch?v=gCXQ0tCf7Rw",
+      "title": "Don't Cry at the Wake (Full Story) | Creaky Door Stories",
+      "series": "creaky-door",
+      "series_name": "Creaky Door Stories",
+      "audience": "grown-ups",
+      "type": "full",
+      "duration_s": 215.5,
+      "duration": "3:36",
+      "published": "2026-12-21",
+      "thumbnail": "assets/videos/creaky-door-21.jpg",
+      "channel": "creaky"
+    },
     {
       "id": "kids-crafts-25",
       "youtube_id": "msgVaiggKwI",
@@ -112,36 +142,6 @@
       "duration_s": 49.5,
       "duration": "0:50",
       "published": "2026-12-19",
-      "thumbnail": null,
-      "channel": "okkate"
-    },
-    {
-      "id": "home-life-tips-57",
-      "youtube_id": "IOOU0DVoa2g",
-      "url": "https://www.youtube.com/watch?v=IOOU0DVoa2g",
-      "title": "Why Run Cold Water, Not Hot, Down the Disposal? #Shorts",
-      "series": "home-life-tips",
-      "series_name": "Home & Life Tips",
-      "audience": "grown-ups",
-      "type": "short",
-      "duration_s": 52.9,
-      "duration": "0:53",
-      "published": "2026-12-19",
-      "thumbnail": "assets/videos/home-life-tips-57.jpg",
-      "channel": "main"
-    },
-    {
-      "id": "okkate-14-s02",
-      "youtube_id": "coGefLzTLfM",
-      "url": "https://www.youtube.com/watch?v=coGefLzTLfM",
-      "title": "He Didn't Know His Own Mother | Padma and Leela Ep 3 #Shorts",
-      "series": "okkate",
-      "series_name": "Okkate",
-      "audience": "grown-ups",
-      "type": "short",
-      "duration_s": 50.2,
-      "duration": "0:50",
-      "published": "2026-12-18",
       "thumbnail": null,
       "channel": "okkate"
     }
