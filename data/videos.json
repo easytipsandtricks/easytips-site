@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "channel": "https://www.youtube.com/channel/UCg96a4lQa2eGcjYYQa8_wFQ",
   "channels": {
     "main": {
@@ -25,6 +25,51 @@
     }
   },
   "videos": [
+    {
+      "id": "drawing-tips-32",
+      "youtube_id": "ayQSlZt7eRM",
+      "url": "https://www.youtube.com/watch?v=ayQSlZt7eRM",
+      "title": "Red Bird, White Snow! Draw a Cardinal #Shorts",
+      "series": "drawing-tips",
+      "series_name": "Drawing Tips",
+      "audience": "kids",
+      "type": "short",
+      "duration_s": 44.7,
+      "duration": "0:45",
+      "published": "2026-12-25",
+      "thumbnail": "assets/videos/drawing-tips-32.jpg",
+      "channel": "kids"
+    },
+    {
+      "id": "how-tech-works-01",
+      "youtube_id": "zZAae_pv7rM",
+      "url": "https://www.youtube.com/watch?v=zZAae_pv7rM",
+      "title": "How the Cloud Scales Itself (Elastic Scaling Explained)",
+      "series": "how-tech-works",
+      "series_name": "How Tech Works",
+      "audience": "grown-ups",
+      "type": "full",
+      "duration_s": 325.4,
+      "duration": "5:25",
+      "published": "2026-12-25",
+      "thumbnail": "assets/videos/how-tech-works-01.jpg",
+      "channel": "main"
+    },
+    {
+      "id": "creaky-door-26",
+      "youtube_id": "IMqdaVuGY4I",
+      "url": "https://www.youtube.com/watch?v=IMqdaVuGY4I",
+      "title": "This Door Opens by Itself Every Night at 3:09",
+      "series": "creaky-door",
+      "series_name": "Creaky Door Stories",
+      "audience": "grown-ups",
+      "type": "short",
+      "duration_s": 14.3,
+      "duration": "0:14",
+      "published": "2026-12-24",
+      "thumbnail": null,
+      "channel": "creaky"
+    },
     {
       "id": "home-life-tips-63",
       "youtube_id": "JSQRhTE3Y5g",
@@ -98,51 +143,6 @@
       "duration": "0:43",
       "published": "2026-12-23",
       "thumbnail": "assets/videos/drawing-tips-31.jpg",
-      "channel": "kids"
-    },
-    {
-      "id": "driving-tips-04",
-      "youtube_id": "AcES7J5QTLI",
-      "url": "https://www.youtube.com/watch?v=AcES7J5QTLI",
-      "title": "Premium vs Regular Gas: Does Your Car Really Need It?",
-      "series": "driving-tips",
-      "series_name": "Driving Tips",
-      "audience": "grown-ups",
-      "type": "full",
-      "duration_s": 265.9,
-      "duration": "4:26",
-      "published": "2026-12-23",
-      "thumbnail": "assets/videos/driving-tips-04.jpg",
-      "channel": "main"
-    },
-    {
-      "id": "home-life-tips-60",
-      "youtube_id": "DAOXpUBd22M",
-      "url": "https://www.youtube.com/watch?v=DAOXpUBd22M",
-      "title": "Let Your Kids Draw the Gift Wrap #Shorts",
-      "series": "home-life-tips",
-      "series_name": "Home & Life Tips",
-      "audience": "grown-ups",
-      "type": "short",
-      "duration_s": 31.2,
-      "duration": "0:31",
-      "published": "2026-12-22",
-      "thumbnail": "assets/videos/home-life-tips-60.jpg",
-      "channel": "main"
-    },
-    {
-      "id": "drawing-tips-33",
-      "youtube_id": "j8KXLYk4V10",
-      "url": "https://www.youtube.com/watch?v=j8KXLYk4V10",
-      "title": "Snowy Scene Drawing for Kids: Big Tree, Small Tree! #Shorts",
-      "series": "drawing-tips",
-      "series_name": "Drawing Tips",
-      "audience": "kids",
-      "type": "short",
-      "duration_s": 44.4,
-      "duration": "0:44",
-      "published": "2026-12-22",
-      "thumbnail": "assets/videos/drawing-tips-33.jpg",
       "channel": "kids"
     }
   ]
