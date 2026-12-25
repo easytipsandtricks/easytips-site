@@ -26,6 +26,21 @@
   },
   "videos": [
     {
+      "id": "drawing-tips-34",
+      "youtube_id": "VRc7fkE5UOA",
+      "url": "https://www.youtube.com/watch?v=VRc7fkE5UOA",
+      "title": "Easy Sled Drawing: Make Our Hero Zoom Downhill! #Shorts",
+      "series": "drawing-tips",
+      "series_name": "Drawing Tips",
+      "audience": "kids",
+      "type": "short",
+      "duration_s": 44.6,
+      "duration": "0:45",
+      "published": "2026-12-25",
+      "thumbnail": "assets/videos/drawing-tips-34.jpg",
+      "channel": "kids"
+    },
+    {
       "id": "drawing-tips-32",
       "youtube_id": "ayQSlZt7eRM",
       "url": "https://www.youtube.com/watch?v=ayQSlZt7eRM",
@@ -128,21 +143,6 @@
       "duration": "0:45",
       "published": "2026-12-23",
       "thumbnail": "assets/videos/kids-crafts-24.jpg",
-      "channel": "kids"
-    },
-    {
-      "id": "drawing-tips-31",
-      "youtube_id": "cNeXDvmM36M",
-      "url": "https://www.youtube.com/watch?v=cNeXDvmM36M",
-      "title": "Bands, Dots, a Bow! Draw a Shiny Ornament to Hang #Shorts",
-      "series": "drawing-tips",
-      "series_name": "Drawing Tips",
-      "audience": "kids",
-      "type": "short",
-      "duration_s": 42.7,
-      "duration": "0:43",
-      "published": "2026-12-23",
-      "thumbnail": "assets/videos/drawing-tips-31.jpg",
       "channel": "kids"
     }
   ]
