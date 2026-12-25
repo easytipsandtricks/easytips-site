@@ -26,6 +26,21 @@
   },
   "videos": [
     {
+      "id": "home-life-tips-63",
+      "youtube_id": "JSQRhTE3Y5g",
+      "url": "https://www.youtube.com/watch?v=JSQRhTE3Y5g",
+      "title": "Forgot to Soften the Butter? Cube It #Shorts",
+      "series": "home-life-tips",
+      "series_name": "Home & Life Tips",
+      "audience": "grown-ups",
+      "type": "short",
+      "duration_s": 36.6,
+      "duration": "0:37",
+      "published": "2026-12-24",
+      "thumbnail": "assets/videos/home-life-tips-63.jpg",
+      "channel": "main"
+    },
+    {
       "id": "home-life-tips-59",
       "youtube_id": "yq_E3Nsa_Sk",
       "url": "https://www.youtube.com/watch?v=yq_E3Nsa_Sk",
@@ -129,21 +144,6 @@
       "published": "2026-12-22",
       "thumbnail": "assets/videos/drawing-tips-33.jpg",
       "channel": "kids"
-    },
-    {
-      "id": "creaky-door-21",
-      "youtube_id": "gCXQ0tCf7Rw",
-      "url": "https://www.youtube.com/watch?v=gCXQ0tCf7Rw",
-      "title": "Don't Cry at the Wake (Full Story) | Creaky Door Stories",
-      "series": "creaky-door",
-      "series_name": "Creaky Door Stories",
-      "audience": "grown-ups",
-      "type": "full",
-      "duration_s": 215.5,
-      "duration": "3:36",
-      "published": "2026-12-21",
-      "thumbnail": "assets/videos/creaky-door-21.jpg",
-      "channel": "creaky"
     }
   ]
 }
