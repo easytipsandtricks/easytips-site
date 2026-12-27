@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "channel": "https://www.youtube.com/channel/UCg96a4lQa2eGcjYYQa8_wFQ",
   "channels": {
     "main": {
@@ -25,6 +25,51 @@
     }
   },
   "videos": [
+    {
+      "id": "how-cars-work-11",
+      "youtube_id": "llVobLp5u30",
+      "url": "https://www.youtube.com/watch?v=llVobLp5u30",
+      "title": "AWD Gets You Going. What Stops You? #Shorts",
+      "series": "how-cars-work",
+      "series_name": "How Cars Work",
+      "audience": "grown-ups",
+      "type": "short",
+      "duration_s": 50.1,
+      "duration": "0:50",
+      "published": "2026-12-26",
+      "thumbnail": null,
+      "channel": "main"
+    },
+    {
+      "id": "home-life-tips-74",
+      "youtube_id": "fwOcEUV7YU8",
+      "url": "https://www.youtube.com/watch?v=fwOcEUV7YU8",
+      "title": "Gift Cards: 3 Checks Before You Give One #Shorts",
+      "series": "home-life-tips",
+      "series_name": "Home & Life Tips",
+      "audience": "grown-ups",
+      "type": "short",
+      "duration_s": 37.6,
+      "duration": "0:38",
+      "published": "2026-12-26",
+      "thumbnail": "assets/videos/home-life-tips-74.jpg",
+      "channel": "main"
+    },
+    {
+      "id": "home-life-tips-72",
+      "youtube_id": "Wt986txV8uU",
+      "url": "https://www.youtube.com/watch?v=Wt986txV8uU",
+      "title": "Empty Stocking? Draw One With Your Kids #Shorts",
+      "series": "home-life-tips",
+      "series_name": "Home & Life Tips",
+      "audience": "grown-ups",
+      "type": "short",
+      "duration_s": 30,
+      "duration": "0:30",
+      "published": "2026-12-25",
+      "thumbnail": "assets/videos/home-life-tips-72.jpg",
+      "channel": "main"
+    },
     {
       "id": "drawing-tips-34",
       "youtube_id": "VRc7fkE5UOA",
@@ -99,51 +144,6 @@
       "published": "2026-12-24",
       "thumbnail": "assets/videos/home-life-tips-63.jpg",
       "channel": "main"
-    },
-    {
-      "id": "home-life-tips-59",
-      "youtube_id": "yq_E3Nsa_Sk",
-      "url": "https://www.youtube.com/watch?v=yq_E3Nsa_Sk",
-      "title": "Poinsettia Isn't the Biggest Pet Risk at Christmas #Shorts",
-      "series": "home-life-tips",
-      "series_name": "Home & Life Tips",
-      "audience": "grown-ups",
-      "type": "short",
-      "duration_s": 52.1,
-      "duration": "0:52",
-      "published": "2026-12-23",
-      "thumbnail": "assets/videos/home-life-tips-59.jpg",
-      "channel": "main"
-    },
-    {
-      "id": "home-life-tips-75",
-      "youtube_id": "GMv-EqE9jjs",
-      "url": "https://www.youtube.com/watch?v=GMv-EqE9jjs",
-      "title": "Why Cocoa Clumps: Make a Paste First #Shorts",
-      "series": "home-life-tips",
-      "series_name": "Home & Life Tips",
-      "audience": "grown-ups",
-      "type": "short",
-      "duration_s": 36.6,
-      "duration": "0:37",
-      "published": "2026-12-23",
-      "thumbnail": "assets/videos/home-life-tips-75.jpg",
-      "channel": "main"
-    },
-    {
-      "id": "kids-crafts-24",
-      "youtube_id": "wpV0rZjBcWw",
-      "url": "https://www.youtube.com/watch?v=wpV0rZjBcWw",
-      "title": "Paper Snowman Craft for Kids: Just 3 Loops! #Shorts",
-      "series": "kids-crafts",
-      "series_name": "Kids Crafts & Activities",
-      "audience": "kids",
-      "type": "short",
-      "duration_s": 44.7,
-      "duration": "0:45",
-      "published": "2026-12-23",
-      "thumbnail": "assets/videos/kids-crafts-24.jpg",
-      "channel": "kids"
     }
   ]
 }
