@@ -26,6 +26,21 @@
   },
   "videos": [
     {
+      "id": "driving-tips-22",
+      "youtube_id": "y-FMua9Z60Q",
+      "url": "https://www.youtube.com/watch?v=y-FMua9Z60Q",
+      "title": "Why Does an EV Lose Range in the Cold?",
+      "series": "driving-tips",
+      "series_name": "Driving Tips",
+      "audience": "grown-ups",
+      "type": "short",
+      "duration_s": 52.5,
+      "duration": "0:53",
+      "published": "2026-12-27",
+      "thumbnail": "assets/videos/driving-tips-22.jpg",
+      "channel": "main"
+    },
+    {
       "id": "how-cars-work-11",
       "youtube_id": "llVobLp5u30",
       "url": "https://www.youtube.com/watch?v=llVobLp5u30",
@@ -129,21 +144,6 @@
       "published": "2026-12-24",
       "thumbnail": null,
       "channel": "creaky"
-    },
-    {
-      "id": "home-life-tips-63",
-      "youtube_id": "JSQRhTE3Y5g",
-      "url": "https://www.youtube.com/watch?v=JSQRhTE3Y5g",
-      "title": "Forgot to Soften the Butter? Cube It #Shorts",
-      "series": "home-life-tips",
-      "series_name": "Home & Life Tips",
-      "audience": "grown-ups",
-      "type": "short",
-      "duration_s": 36.6,
-      "duration": "0:37",
-      "published": "2026-12-24",
-      "thumbnail": "assets/videos/home-life-tips-63.jpg",
-      "channel": "main"
     }
   ]
 }
