@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-29",
+  "updated": "2026-12-31",
   "channel": "https://www.youtube.com/channel/UCg96a4lQa2eGcjYYQa8_wFQ",
   "channels": {
     "main": {
@@ -25,6 +25,21 @@
     }
   },
   "videos": [
+    {
+      "id": "creaky-door-23",
+      "youtube_id": "HcGXuWphJc0",
+      "url": "https://www.youtube.com/watch?v=HcGXuWphJc0",
+      "title": "The Bell Rang. It Never Moved. | The Signal-Man Part 2/3",
+      "series": "creaky-door",
+      "series_name": "Creaky Door Stories",
+      "audience": "grown-ups",
+      "type": "short",
+      "duration_s": 68.5,
+      "duration": "1:09",
+      "published": "2026-12-30",
+      "thumbnail": "assets/videos/creaky-door-23.jpg",
+      "channel": "creaky"
+    },
     {
       "id": "creaky-door-22",
       "youtube_id": "G0d_EsyLkK8",
@@ -128,21 +143,6 @@
       "duration": "0:38",
       "published": "2026-12-26",
       "thumbnail": "assets/videos/home-life-tips-74.jpg",
-      "channel": "main"
-    },
-    {
-      "id": "home-life-tips-72",
-      "youtube_id": "Wt986txV8uU",
-      "url": "https://www.youtube.com/watch?v=Wt986txV8uU",
-      "title": "Empty Stocking? Draw One With Your Kids #Shorts",
-      "series": "home-life-tips",
-      "series_name": "Home & Life Tips",
-      "audience": "grown-ups",
-      "type": "short",
-      "duration_s": 30,
-      "duration": "0:30",
-      "published": "2026-12-25",
-      "thumbnail": "assets/videos/home-life-tips-72.jpg",
       "channel": "main"
     }
   ]
