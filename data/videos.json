@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "channel": "https://www.youtube.com/channel/UCg96a4lQa2eGcjYYQa8_wFQ",
   "channels": {
     "main": {
@@ -25,6 +25,21 @@
     }
   },
   "videos": [
+    {
+      "id": "home-life-tips-68",
+      "youtube_id": "TYJu8hlHHI8",
+      "url": "https://www.youtube.com/watch?v=TYJu8hlHHI8",
+      "title": "New Year's Eve Fireworks: Give Your Pet a Quiet Room #Shorts",
+      "series": "home-life-tips",
+      "series_name": "Home & Life Tips",
+      "audience": "grown-ups",
+      "type": "short",
+      "duration_s": 30,
+      "duration": "0:30",
+      "published": "2026-12-31",
+      "thumbnail": "assets/videos/home-life-tips-68.jpg",
+      "channel": "main"
+    },
     {
       "id": "creaky-door-23",
       "youtube_id": "HcGXuWphJc0",
@@ -128,21 +143,6 @@
       "duration": "0:50",
       "published": "2026-12-26",
       "thumbnail": null,
-      "channel": "main"
-    },
-    {
-      "id": "home-life-tips-74",
-      "youtube_id": "fwOcEUV7YU8",
-      "url": "https://www.youtube.com/watch?v=fwOcEUV7YU8",
-      "title": "Gift Cards: 3 Checks Before You Give One #Shorts",
-      "series": "home-life-tips",
-      "series_name": "Home & Life Tips",
-      "audience": "grown-ups",
-      "type": "short",
-      "duration_s": 37.6,
-      "duration": "0:38",
-      "published": "2026-12-26",
-      "thumbnail": "assets/videos/home-life-tips-74.jpg",
       "channel": "main"
     }
   ]
