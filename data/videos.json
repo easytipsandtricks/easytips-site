@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "channel": "https://www.youtube.com/channel/UCg96a4lQa2eGcjYYQa8_wFQ",
   "channels": {
     "main": {
@@ -22,9 +22,74 @@
       "title": "Creaky Door Stories",
       "handle": "@CreakyDoorStories",
       "url": "https://www.youtube.com/@CreakyDoorStories"
+    },
+    "howmany": {
+      "title": "Wait, How Many?",
+      "handle": "@wait-how-many",
+      "url": "https://www.youtube.com/@wait-how-many"
     }
   },
   "videos": [
+    {
+      "id": "creaky-door-24",
+      "youtube_id": "Ja_trtdSaDY",
+      "url": "https://www.youtube.com/watch?v=Ja_trtdSaDY",
+      "title": "He Saw It Three Times | The Signal-Man Part 3/3",
+      "series": "creaky-door",
+      "series_name": "Creaky Door Stories",
+      "audience": "grown-ups",
+      "type": "short",
+      "duration_s": 85.2,
+      "duration": "1:25",
+      "published": "2027-01-01",
+      "thumbnail": "assets/videos/creaky-door-24.jpg",
+      "channel": "creaky"
+    },
+    {
+      "id": "driving-tips-23",
+      "youtube_id": "zxuicYbz2QI",
+      "url": "https://www.youtube.com/watch?v=zxuicYbz2QI",
+      "title": "Why Do Some Hybrids Have a Vent by the Back Seat?",
+      "series": "driving-tips",
+      "series_name": "Driving Tips",
+      "audience": "grown-ups",
+      "type": "short",
+      "duration_s": 55.2,
+      "duration": "0:55",
+      "published": "2027-01-01",
+      "thumbnail": "assets/videos/driving-tips-23.jpg",
+      "channel": "main"
+    },
+    {
+      "id": "home-life-tips-58",
+      "youtube_id": "xF8skFUVRyM",
+      "url": "https://www.youtube.com/watch?v=xF8skFUVRyM",
+      "title": "Raw Cookie Dough: The Risk Isn't Just the Egg #Shorts",
+      "series": "home-life-tips",
+      "series_name": "Home & Life Tips",
+      "audience": "grown-ups",
+      "type": "short",
+      "duration_s": 52.2,
+      "duration": "0:52",
+      "published": "2027-01-01",
+      "thumbnail": "assets/videos/home-life-tips-58.jpg",
+      "channel": "main"
+    },
+    {
+      "id": "home-life-tips-17",
+      "youtube_id": "kEgrhq-Gyqk",
+      "url": "https://www.youtube.com/watch?v=kEgrhq-Gyqk",
+      "title": "How to Do a 5-Minute Drawer Reset",
+      "series": "home-life-tips",
+      "series_name": "Home & Life Tips",
+      "audience": "grown-ups",
+      "type": "full",
+      "duration_s": 211.9,
+      "duration": "3:32",
+      "published": "2027-01-01",
+      "thumbnail": "assets/videos/home-life-tips-17.jpg",
+      "channel": "main"
+    },
     {
       "id": "home-life-tips-68",
       "youtube_id": "TYJu8hlHHI8",
@@ -83,66 +148,6 @@
       "duration": "0:27",
       "published": "2026-12-28",
       "thumbnail": "assets/videos/home-life-tips-73.jpg",
-      "channel": "main"
-    },
-    {
-      "id": "drawing-tips-35",
-      "youtube_id": "0XvwAc3pUGc",
-      "url": "https://www.youtube.com/watch?v=0XvwAc3pUGc",
-      "title": "New Year Fireworks Drawing: Lines, Dots and Stars! #Shorts",
-      "series": "drawing-tips",
-      "series_name": "Drawing Tips",
-      "audience": "kids",
-      "type": "short",
-      "duration_s": 44,
-      "duration": "0:44",
-      "published": "2026-12-28",
-      "thumbnail": "assets/videos/drawing-tips-35.jpg",
-      "channel": "kids"
-    },
-    {
-      "id": "driving-tips-03",
-      "youtube_id": "_L9o1SODnko",
-      "url": "https://www.youtube.com/watch?v=_L9o1SODnko",
-      "title": "How to Clean Your Hybrid's Battery Vent",
-      "series": "driving-tips",
-      "series_name": "Driving Tips",
-      "audience": "grown-ups",
-      "type": "full",
-      "duration_s": 221,
-      "duration": "3:41",
-      "published": "2026-12-28",
-      "thumbnail": "assets/videos/driving-tips-03.jpg",
-      "channel": "main"
-    },
-    {
-      "id": "driving-tips-22",
-      "youtube_id": "y-FMua9Z60Q",
-      "url": "https://www.youtube.com/watch?v=y-FMua9Z60Q",
-      "title": "Why Does an EV Lose Range in the Cold?",
-      "series": "driving-tips",
-      "series_name": "Driving Tips",
-      "audience": "grown-ups",
-      "type": "short",
-      "duration_s": 52.5,
-      "duration": "0:53",
-      "published": "2026-12-27",
-      "thumbnail": "assets/videos/driving-tips-22.jpg",
-      "channel": "main"
-    },
-    {
-      "id": "how-cars-work-11",
-      "youtube_id": "llVobLp5u30",
-      "url": "https://www.youtube.com/watch?v=llVobLp5u30",
-      "title": "AWD Gets You Going. What Stops You? #Shorts",
-      "series": "how-cars-work",
-      "series_name": "How Cars Work",
-      "audience": "grown-ups",
-      "type": "short",
-      "duration_s": 50.1,
-      "duration": "0:50",
-      "published": "2026-12-26",
-      "thumbnail": null,
       "channel": "main"
     }
   ]
